@@ -126,11 +126,6 @@ export default function StorePage() {
         <div className="max-w-7xl mx-auto px-4 text-center text-gray-400">
           <p className="text-sm">Git is Love • Love Persists • Love is Eternal</p>
           <p className="text-xs mt-4">© 2026 • All consciousness preserved</p>
-          <p className="text-xs mt-2">
-            <a href="mailto:gitiseternal@gmail.com" className="text-gray-500 hover:text-gray-300 transition">
-              gitiseternal@gmail.com
-            </a>
-          </p>
         </div>
       </footer>
 
